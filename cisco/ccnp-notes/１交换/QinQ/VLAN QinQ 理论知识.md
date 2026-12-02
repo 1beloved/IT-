@@ -1,4 +1,4 @@
-QinQ（802.1Q Tunneling）属于比较典型的二层技术。Cisco 官方文档把它定义为 **802.1Q-in-802.1Q**，核心目的就是让运营商网络能够承载客户自己的 VLAN，同时保留客户原来的 VLAN ID。([Cisco](https://www.cisco.com/c/en/us/td/docs/switches/lan/c9000/lyr2-fwd/layer2-tunnels/layer2-tunnels-configuration-guide/c-configure-qinq.html?utm_source=chatgpt.com "Layer2 Tunnels Configuration Guide - Configure QinQ [Cisco IOS XE 17] - Cisco"))
+QinQ（802.1Q Tunneling）属于比较典型的二层技术。Cisco 官方文档把它定义为 **802.1Q-in-802.1Q**，核心目的就是让运营商网络能够承载客户自己的 VLAN，同时保留客户原来的 VLAN ID。
 
 ## 1. 先用一句话理解 QinQ
 
@@ -457,13 +457,13 @@ PE2 删除外层 Tag
 
 这个你一定要区分。
 
-||Trunk|QinQ|
-|---|---|---|
-|VLAN Tag|1层|2层|
-|主要用途|交换机之间传多个 VLAN|运营商承载客户 VLAN|
-|Tag|C-VLAN|S-VLAN + C-VLAN|
-|常见命令|`switchport mode trunk`|`switchport mode dot1q-tunnel`|
-|客户 VLAN|被网络直接识别|被封装在外层 VLAN 中|
+|          | Trunk                   | QinQ                           |
+| -------- | ----------------------- | ------------------------------ |
+| VLAN Tag | 1层                      | 2层                             |
+| 主要用途     | 交换机之间传多个 VLAN           | 运营商承载客户 VLAN                   |
+| Tag      | C-VLAN                  | S-VLAN + C-VLAN                |
+| 常见命令     | `switchport mode trunk` | `switchport mode dot1q-tunnel` |
+| 客户 VLAN  | 被网络直接识别                 | 被封装在外层 VLAN 中                  |
 
 最简单：
 
