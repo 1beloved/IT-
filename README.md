@@ -12,6 +12,12 @@ IT/
 │   ├── ccnp-notes/    CCNP 学习笔记
 │   └── ccnp-labs/     CCNP 实验：EVE-NG 拓扑与设备配置
 └── linux/             Linux 学习笔记
+|
+------python/
+|        |__  Netdevops
+|        |__  python 基础
+|        |___  毕业设计（还没做完） 
+
 ```
 
 ## 各目录说明
@@ -51,6 +57,8 @@ git clone https://github.com/1beloved/IT-.git
 
 - 配置文件是文本格式，可以直接在设备命令行里粘贴使用。
 - EVE-NG 拓扑文件（`.unl`）需要在 EVE-NG 中导入，设备镜像需要自行准备。
+
+### python
 
 ## 说明
 
